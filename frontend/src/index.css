@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* A couple of small base tweaks. Keeping this minimal on purpose. */
+body {
+  font-family: ui-sans-serif, system-ui, Arial, sans-serif;
+  color: #1f2937; /* gray-800 */
+}
+
+/* Smooth scroll when the "Enroll Now" button jumps to the form */
+html {
+  scroll-behavior: smooth;
+}
