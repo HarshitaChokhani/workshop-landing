@@ -18,10 +18,6 @@ workshop-landing/
     └── server.js
 ```
 
-## How to run
-
-You need [Node.js](https://nodejs.org/) installed (v18 or newer).
-
 ### 1. Start the backend
 
 ```bash
@@ -56,8 +52,8 @@ Example request:
 
 ```json
 {
-  "name": "Aman Kumar",
-  "email": "aman@example.com",
+  "name": "Harshita CHokhani",
+  "email": "harshita@example.com",
   "phone": "9876543210"
 }
 ```
@@ -84,12 +80,3 @@ The registration form checks that:
 
 On a successful submit, a small success message is shown below the form.
 
-## Optional: MongoDB
-
-The backend currently just logs each enquiry to the console to keep things
-simple. To store enquiries, you could add MongoDB with Mongoose:
-
-1. `npm install mongoose` inside `backend/`.
-2. Connect to your database and save the `{ name, email, phone }` object
-   inside the `/api/enquiry` handler before sending the response.
-```
